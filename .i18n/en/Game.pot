@@ -1,0 +1,727 @@
+msgid ""
+msgstr "Project-Id-Version: Game v4.28.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-19\n"
+"Last-Translator: \n"
+"Language-Team: none\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit"
+
+#. §0: `IntEq_mk h`
+#. §1: `a + d = c + b`
+#. §2: `(a —— b) ≡ᵢ (c —— d)`
+#: Game.MyInt.Definition
+msgid "§0 converts a natural-number equality §1\n"
+"    into the integer equality §2."
+msgstr ""
+
+#: Game.Levels.Integers.L03_IntEqTrans
+msgid "Integer Equality is Transitive"
+msgstr ""
+
+#: Game.Levels.Integers.L01_IntEqRefl
+#: Game.Levels.Integers.L02_IntEqSymm
+#: Game.Levels.Integers.L03_IntEqTrans
+#: Game.Levels.Integers.L04_AddWellDefined
+#: Game.Levels.Integers.L05_AddComm
+#: Game.Levels.Integers.L06_NegWellDefined
+#: Game.Levels.Integers.L07_Trichotomy
+#: Game.Levels.Sequences.L01_ConstZeroSteady
+#: Game.Levels.Sequences.L02_NatNotSteady
+#: Game.Levels.Sequences.L03_HarmonicOneSteady
+#: Game.Levels.Sequences.L04_ConstCauchy
+#: Game.Levels.Sequences.L05_NatNotCauchy
+#: Game.Levels.Sequences.L06_HarmonicCauchy
+#: Game.Levels.Continuity.L01_SqContinuous
+#: Game.Levels.Continuity.L02_InvContinuous
+#: Game.Levels.Continuity.L02_InvContinuous
+msgid ""
+msgstr ""
+
+#. §0: `IntNeg_def`
+#. §1: `(-(a —— b)) ≡ᵢ (c —— d) ↔ b + d = c + a`
+#: Game.MyInt.Definition
+msgid "§0 is the iff characterization of integer negation:\n"
+"    §1.\n"
+"    Drag in the default (forward) direction to unpack the negated integer into\n"
+"    the underlying natural-number equality, or right-click to reverse the arrow\n"
+"    and repack it."
+msgstr ""
+
+#: Game.Levels.Integers.L06_NegWellDefined
+msgid "Equal Integers Have Equal Negations"
+msgstr ""
+
+#. §0: `(a —— b) +ᵢ (c —— d) = (a + c) —— (b + d)`
+#. §1: `(a —— b) ≡ᵢ (a' —— b')`
+#. §2: `(c —— d) ≡ᵢ (c' —— d')`
+#. §3: `(a + c) —— (b + d) ≡ᵢ (a' + c') —— (b' + d')`
+#: Game.Levels.Integers.L04_AddWellDefined
+msgid "We define integer addition by §0.\n"
+"\n"
+"For this to make sense, we must check that equal integers produce\n"
+"equal sums. That is: if §1 and\n"
+"§2, then\n"
+"§3."
+msgstr ""
+
+#. §0: `x_n = n`
+#: Game.Levels.Sequences.L05_NatNotCauchy
+msgid "The sequence §0 is not Cauchy: consecutive terms always differ\n"
+"by exactly 1, no matter how far out in the sequence you go. So no tail\n"
+"of the sequence can be squeezed inside a tolerance smaller than 1."
+msgstr ""
+
+#: GameServer.RpcHandlers
+msgid "intermediate goal solved! 🎉"
+msgstr ""
+
+#. §0: `(a + c) —— (b + d) ≡ᵢ (c + a) —— (d + b)`
+#. §1: `(a + c) + (d + b) = (c + a) + (b + d)`
+#: Game.Levels.Integers.L05_AddComm
+msgid "Prove that integer addition is commutative:\n"
+"§0.\n"
+"\n"
+"This reduces to showing §1,\n"
+"which follows from commutativity of natural number addition."
+msgstr ""
+
+#: Game.Levels.Sequences.L02_NatNotSteady
+msgid "x_n = n is Not ε-Steady"
+msgstr ""
+
+#: Game.Levels.Integers.L07_Trichotomy
+msgid "Every integer falls into exactly one of three categories!\n"
+"This is a fundamental property that distinguishes the integers\n"
+"from just being pairs of natural numbers."
+msgstr ""
+
+#. §0: `sq_sub_sq_factor x y`
+#. §1: `x^2 - y^2 = (x - y) * (x + y)`
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+msgid "§0 proves §1."
+msgstr ""
+
+#: Game.Metadata
+msgid "Rewrite the goal or a hypothesis using an equality or equivalence."
+msgstr ""
+
+#: Game.Levels.Sequences.L03_HarmonicOneSteady
+msgid "x_n = 1/(1+n) is 1-Steady"
+msgstr ""
+
+#. §0: `x_n = 1/(1+n)`
+#. §1: `[0, 1]`
+#. §2: `|x_n − x_m| ≤ 1`
+#: Game.Levels.Sequences.L03_HarmonicOneSteady
+msgid "The sequence §0 is 1-steady.\n"
+"\n"
+"Reference proof: every term lies in §1, so §2."
+msgstr ""
+
+#. §0: `1/(1+n)`
+#: Game.Levels.Sequences.L06_HarmonicCauchy
+msgid "Well done! You've finished Sequences World.\n"
+"\n"
+"The sequence §0 is Cauchy — its terms bunch together as they\n"
+"head toward 0. In the next chapter, we'll use Cauchy sequences of\n"
+"rationals to *build* the real numbers."
+msgstr ""
+
+#: Game.Levels.Integers.L04_AddWellDefined
+msgid "Integer addition respects integer equality (is well-defined)."
+msgstr ""
+
+#: Game.Levels.Integers.L02_IntEqSymm
+msgid "Integer Equality is Symmetric"
+msgstr ""
+
+#. §0: `f(x) = 1/x`
+#. §1: `x₀ > 0`
+#. §2: `ε > 0`
+#. §3: `δ = min (x₀/2) (ε * x₀ * x₀ / 2)`
+#. §4: `x > 0`
+#. §5: `|x - x₀| ≤ δ`
+#. §6: `|x - x₀| ≤ x₀/2`
+#. §7: `x₀/2 ≤ x`
+#. §8: `x * x₀ ≥ x₀ * x₀ / 2`
+#. §9: `1/x - 1/x₀ = (x₀ - x)/(x * x₀)`
+#. §10: `ε`
+#: Game.Levels.Continuity.L02_InvContinuous
+msgid "Show that §0 is continuous on the positive reals,\n"
+"in the ε–δ form of Tao's Proposition 9.4.7 (d).\n"
+"\n"
+"**Strategy.** Given §1 and §2, propose\n"
+"\n"
+"  §3\n"
+"\n"
+"Then for any §4 with §5:\n"
+"\n"
+"1. §6 forces §7, hence §8.\n"
+"2. The identity §9 rewrites the goal.\n"
+"3. Dividing and multiplying by §10 closes the estimate."
+msgstr ""
+
+#. §0: `ε > 0`
+#: Game.Levels.Sequences.L04_ConstCauchy
+msgid "A sequence is **Cauchy** when, for every §0, it is eventually\n"
+"ε-steady — meaning some tail of the sequence is ε-steady.\n"
+"\n"
+"Constant sequences are the simplest Cauchy sequences: *any* tolerance\n"
+"works from the very beginning, because every term is the same."
+msgstr ""
+
+#: GameServer.RpcHandlers
+msgid "level completed with warnings… 🎭"
+msgstr ""
+
+#. §0: `lemma_1 a b ha hb`
+#. §1: `1/a - 1/b = (b - a) / (a * b)`
+#. §2: `ha : a > 0`
+#. §3: `hb : b > 0`
+#: Game.Continuity.Definition
+msgid "§0 proves §1 from §2 and §3."
+msgstr ""
+
+#: Game.Levels.Integers.L07_Trichotomy
+msgid "Every integer is zero, positive, or negative."
+msgstr ""
+
+#. §0: `x_n = 1/(1+n)`
+#. §1: `ε > 0`
+#. §2: `[0, ε]`
+#: Game.Levels.Sequences.L06_HarmonicCauchy
+msgid "The harmonic-style sequence §0 squeezes toward 0.\n"
+"Given any tolerance §1, we can go far enough out in the sequence\n"
+"that every remaining term lies inside §2, and so pairs of tail\n"
+"terms differ by at most ε.\n"
+"\n"
+"This is the boss level for Sequences World."
+msgstr ""
+
+#. §0: `x_n = n`
+#. §1: `½`
+#: Game.Levels.Sequences.L05_NatNotCauchy
+msgid "Because consecutive terms of §0 are always distance 1 apart,\n"
+"no tail is ever §1-steady."
+msgstr ""
+
+#: Game.Levels.Integers.L04_AddWellDefined
+msgid "Integer addition is well-defined! The operation on representatives\n"
+"respects the equivalence relation."
+msgstr ""
+
+#. §0: `f(x) = x^2`
+#. §1: `ℝ`
+#. §2: `x₀ : ℝ`
+#. §3: `ε > 0`
+#. §4: `δ = min 1 (ε / (2 * |x₀| + 1))`
+#. §5: `x`
+#. §6: `|x - x₀| ≤ δ`
+#. §7: `|x - x₀| ≤ 1`
+#. §8: `|x + x₀| ≤ 2 * |x₀| + 1`
+#. §9: `x^2 - x₀^2 = (x - x₀)(x + x₀)`
+#: Game.Levels.Continuity.L01_SqContinuous
+msgid "Show that §0 is continuous on all of §1,\n"
+"in the ε–δ form of Tao's Proposition 9.4.7 (b).\n"
+"\n"
+"**Strategy.** Given §2 and §3, propose\n"
+"\n"
+"  §4\n"
+"\n"
+"Then for any §5 with §6:\n"
+"\n"
+"1. §7 forces §8.\n"
+"2. The identity §9 rewrites the goal.\n"
+"3. Multiply the two bounds and cancel the denominator."
+msgstr ""
+
+#. §0: `abs_add_le_two_mul_abs_add_one x x₀ h`
+#. §1: `h : |x - x₀| ≤ 1`
+#. §2: `|x + x₀| ≤ 2 * |x₀| + 1`
+#: Game.Continuity.Definition
+msgid "§0 converts §1\n"
+"    into §2."
+msgstr ""
+
+#. §0: `x_n = n`
+#. §1: `ε = 1/2`
+#. §2: `N`
+#. §3: `x_N = N`
+#. §4: `x_{N+1} = N+1`
+#: Game.Levels.Sequences.L05_NatNotCauchy
+msgid "The sequence §0 is not Cauchy.\n"
+"\n"
+"Reference proof: pick §1. For any candidate §2, the terms\n"
+"§3 and §4 differ by 1 > 1/2."
+msgstr ""
+
+#. §0: `c`
+#. §1: `x_n = c`
+#. §2: `N = 0`
+#. §3: `c`
+#. §4: `|c − c| = 0 ≤ ε`
+#: Game.Levels.Sequences.L04_ConstCauchy
+msgid "For every §0, the constant sequence §1 is Cauchy.\n"
+"\n"
+"Reference proof: take §2. Any two terms equal §3, so §4."
+msgstr ""
+
+#: Game.Levels.Integers.L01_IntEqRefl
+msgid "Integer Equality is Reflexive"
+msgstr ""
+
+#: Game.Metadata
+msgid "Try to solve positivity, nonnegativity, or nonzeroness goals automatically."
+msgstr ""
+
+#: Game.Levels.Integers.L07_Trichotomy
+msgid "The Trichotomy of Integers"
+msgstr ""
+
+#: Game.Levels.Sequences.L05_NatNotCauchy
+msgid "x_n = n is Not Cauchy"
+msgstr ""
+
+#. §0: `x_n = c`
+#: Game.Levels.Sequences.L01_ConstZeroSteady
+msgid "The constant sequence §0 is 0-steady.\n"
+"\n"
+"Reference proof adapted from Tao, *Analysis I*, Example 5.1.5."
+msgstr ""
+
+#. §0: `zero_lt_one`
+#. §1: `0 < 1`
+#: Game.Continuity.Definition
+msgid "§0 is the inequality §1."
+msgstr ""
+
+#. §0: `a —— b`
+#. §1: `≡ᵢ`
+#. §2: `a + d = c + b`
+#: Game.Levels.Integers.L01_IntEqRefl
+msgid "We define the integers as formal differences §0 of natural numbers.\n"
+"Two integers are equal, written §1, when §2.\n"
+"\n"
+"Prove that every integer is equal to itself."
+msgstr ""
+
+#. §0: `(a —— b)`
+#. §1: `a = b`
+#. §2: `a > b`
+#. §3: `a < b`
+#. §4: `eq_or_lt_or_gt`
+#. §5: `a = b ∨ (∃ k, a = b + (k + 1)) ∨ (∃ k, b = a + (k + 1))`
+#: Game.Levels.Integers.L07_Trichotomy
+msgid "Every integer is exactly one of: zero, positive, or negative.\n"
+"\n"
+"In terms of formal differences: given any §0, either\n"
+"§1 (the integer is zero), or §2 (it's positive),\n"
+"or §3 (it's negative).\n"
+"\n"
+"This is the boss level! Use §4 from your inventory,\n"
+"which gives you §5."
+msgstr ""
+
+#. §0: `Rat.Close ε x y`
+#. §1: `|x - y| ≤ ε`
+#: Game.Sequences.Basic
+msgid "§0 means §1."
+msgstr ""
+
+#: Game
+msgid "The Real Numbers Game"
+msgstr ""
+
+#: Game.Levels.Integers.L06_NegWellDefined
+msgid "Integer negation respects integer equality (is well-defined)."
+msgstr ""
+
+#: Game.Levels.Sequences.L06_HarmonicCauchy
+msgid "x_n = 1/(1+n) is Cauchy"
+msgstr ""
+
+#. §0: `eq_refl a`
+#. §1: `a = a`
+#: Game.MyInt.Definition
+#: Game.MyInt.Definition
+#: Game.MyInt.Definition
+#: Game.MyInt.Definition
+#: Game.MyInt.Definition
+#: Game.MyInt.Definition
+msgid "§0 is a proof that §1."
+msgstr ""
+
+#. §0: `(a —— b) ≡ᵢ (c —— d)`
+#. §1: `(c —— d) ≡ᵢ (e —— f)`
+#. §2: `(a —— b) ≡ᵢ (e —— f)`
+#: Game.Levels.Integers.L03_IntEqTrans
+msgid "If §0 and §1,\n"
+"then §2.\n"
+"\n"
+"This is the trickiest equivalence-relation property. The key idea:\n"
+"add the two underlying equations, rearrange, then cancel."
+msgstr ""
+
+#: GameServer.RpcHandlers
+msgid "level completed! 🎉"
+msgstr ""
+
+#. §0: `Close_def`
+#. §1: `Rat.Close ε x y`
+#. §2: `|x - y| ≤ ε`
+#: Game.Sequences.Basic
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+msgid "§0 rewrites §1 as §2."
+msgstr ""
+
+#. §0: `IntEq_elim h`
+#. §1: `(a —— b) ≡ᵢ (c —— d)`
+#. §2: `a + d = c + b`
+#: Game.MyInt.Definition
+msgid "§0 converts an integer equality §1\n"
+"    into the natural-number equality §2."
+msgstr ""
+
+#: Game.Levels.Continuity.L02_InvContinuous
+msgid "1/x is continuous on (0, ∞)"
+msgstr ""
+
+#. §0: `Steady.coe`
+#: Game.Sequences.Basic
+msgid "§0 rewrites ε-steadiness of a nat-indexed function pointwise."
+msgstr ""
+
+#. §0: `mul_pos ha hb`
+#. §1: `ha : 0 < a`
+#. §2: `hb : 0 < b`
+#. §3: `0 < a * b`
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+msgid "§0 converts §1 and §2 into §3."
+msgstr ""
+
+#. §0: `x₀ : ℝ`
+#. §1: `ε > 0`
+#. §2: `δ > 0`
+#. §3: `|x^2 - x₀^2| ≤ ε`
+#. §4: `|x - x₀| ≤ δ`
+#: Game.Levels.Continuity.L01_SqContinuous
+msgid "For every §0 and §1, there is a §2 such that\n"
+"§3 whenever §4."
+msgstr ""
+
+#. §0: `ε > 0`
+#. §1: `x_n = n`
+#. §2: `N > ε`
+#. §3: `|x_0 − x_{N+1}| = N+1 > ε`
+#: Game.Levels.Sequences.L02_NatNotSteady
+msgid "For every §0, the sequence §1 is not ε-steady.\n"
+"\n"
+"Reference proof: pick §2. Then §3."
+msgstr ""
+
+#. §0: `x_n = 1/(1+n)`
+#. §1: `Sequence.IsCauchy.harmonic`
+#. §2: `ε > 0`
+#. §3: `N > 1/ε`
+#. §4: `j, k ≥ N`
+#. §5: `1/(1+j)`
+#. §6: `1/(1+k)`
+#. §7: `[0, 1/(1+N)]`
+#. §8: `1/(1+N) < 1/N < ε`
+#: Game.Levels.Sequences.L06_HarmonicCauchy
+msgid "The sequence §0 is Cauchy.\n"
+"\n"
+"Reference proof adapted from Tao, *Analysis I*, Proposition 5.1.11\n"
+"(§1).\n"
+"\n"
+"Given §2, pick §3. For §4, both §5 and\n"
+"§6 lie in §7, so their distance is at most\n"
+"§8."
+msgstr ""
+
+#: Game.Levels.Integers.L04_AddWellDefined
+msgid "Integer Addition is Well-Defined"
+msgstr ""
+
+#: Game
+msgid "Build the integers from the natural numbers."
+msgstr ""
+
+#: Game.Levels.Integers.L05_AddComm
+msgid "Integer addition is commutative."
+msgstr ""
+
+#: Game.Levels.Integers.L05_AddComm
+msgid "Integer addition inherits commutativity directly from the natural numbers."
+msgstr ""
+
+#. §0: `ℕ → ℚ`
+#. §1: `n, m`
+#. §2: `|x_n − x_m| ≤ ε`
+#. §3: `x_n = c`
+#. §4: `n`
+#. §5: `c`
+#: Game.Levels.Sequences.L01_ConstZeroSteady
+msgid "Welcome to Sequences World!\n"
+"\n"
+"A sequence of rationals is a function §0. We say a sequence is\n"
+"**ε-steady** when any two terms are within ε of each other:\n"
+"for all §1, §2.\n"
+"\n"
+"The simplest sequence is a constant one: §3 for every §4.\n"
+"Such a sequence never moves, so every pair of terms has distance 0.\n"
+"\n"
+"Show that for any §5, the constant sequence is 0-steady."
+msgstr ""
+
+#. §0: `x_n = n`
+#: Game.Levels.Sequences.L02_NatNotSteady
+msgid "Because §0 is unbounded, no single ε can contain the spread\n"
+"between its terms."
+msgstr ""
+
+#: Game.Levels.Integers.L06_NegWellDefined
+msgid "Integer negation is well-defined! Taking the negative of a formal\n"
+"difference respects the equivalence relation."
+msgstr ""
+
+#. §0: `x₀`
+#. §1: `|x - x₀|`
+#. §2: `|x + x₀|`
+#: Game.Levels.Continuity.L01_SqContinuous
+msgid "Quadratic growth is still tame on a small neighborhood of §0:\n"
+"once §1 is small, the factor §2 stays bounded, so the\n"
+"difference of squares can be made arbitrarily small."
+msgstr ""
+
+#: Game.Levels.Sequences.L04_ConstCauchy
+msgid "Every Constant Sequence is Cauchy"
+msgstr ""
+
+#. §0: `a`
+#. §1: `b`
+#. §2: `a = b`
+#: Game.MyInt.Definition
+msgid "Natural number trichotomy: for any §0 and §1, either §2, or one is\n"
+"    strictly greater than the other (with an explicit witness)."
+msgstr ""
+
+#. §0: `x_n = n`
+#. §1: `0, 1, 2, 3, …`
+#. §2: `x_n = n`
+#: Game.Levels.Sequences.L02_NatNotSteady
+msgid "The sequence §0 marches off to infinity: §1.\n"
+"\n"
+"No matter how large a tolerance ε you pick, you can always find two\n"
+"terms of this sequence that are farther apart than ε. So for *every*\n"
+"positive ε, §2 fails to be ε-steady."
+msgstr ""
+
+#. §0: `add_right_cancel h`
+#. §1: `h : a + c = b + c`
+#. §2: `a = b`
+#: Game.MyInt.Definition
+#: Game.MyInt.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+msgid "§0 converts §1 into §2."
+msgstr ""
+
+#. §0: `x₀ > 0`
+#. §1: `ε > 0`
+#. §2: `δ > 0`
+#. §3: `|1/x - 1/x₀| ≤ ε`
+#. §4: `x > 0`
+#. §5: `|x - x₀| ≤ δ`
+#: Game.Levels.Continuity.L02_InvContinuous
+msgid "For every §0 and §1, there is a §2 such that\n"
+"§3 whenever §4 and §5."
+msgstr ""
+
+#: Game.Levels.Integers.L02_IntEqSymm
+msgid "Integer equality is symmetric."
+msgstr ""
+
+#. §0: `≡ᵢ`
+#: Game.Levels.Integers.L03_IntEqTrans
+msgid "By adding the two underlying equations and cancelling,\n"
+"we showed that integer equality is transitive. Together with\n"
+"reflexivity and symmetry, this makes §0 an equivalence relation!"
+msgstr ""
+
+#. §0: `(a —— b)`
+#. §1: `a + b = a + b`
+#: Game.Levels.Integers.L01_IntEqRefl
+msgid "The integer §0 equals itself because §1."
+msgstr ""
+
+#: Game.Metadata
+msgid "Close the current goal when both sides are definitionally equal."
+msgstr ""
+
+#: Game.Levels.Integers.L02_IntEqSymm
+msgid "Symmetry is straightforward: just flip the underlying natural number equality."
+msgstr ""
+
+#. §0: `1/(1+n)`
+#. §1: `[0, 1]`
+#: Game.Levels.Sequences.L03_HarmonicOneSteady
+msgid "Every term of §0 lies in §1, so differences are bounded by 1."
+msgstr ""
+
+#: Game
+msgid "Following Tao's Analysis I, construct the integers as formal differences\n"
+"of natural numbers and prove their fundamental properties."
+msgstr ""
+
+#. §0: `a = b`
+#. §1: `b = a`
+#: Game.Metadata
+msgid "Turn a goal §0 into §1 (or vice versa)."
+msgstr ""
+
+#: Game.Levels.Sequences.L01_ConstZeroSteady
+msgid "A Constant Sequence is 0-Steady"
+msgstr ""
+
+#. §0: `sq_half_le_mul_of_half_le x x₀ hx₀ h`
+#. §1: `hx₀ : 0 ≤ x₀`
+#. §2: `h : x₀/2 ≤ x`
+#. §3: `x₀ * x₀ / 2 ≤ x * x₀`
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+#: Game.Continuity.Definition
+msgid "§0 converts §1 and §2\n"
+"    into §3."
+msgstr ""
+
+#: Game
+msgid "*Game version: 0.1.0*\n"
+"\n"
+"Based on Section 4.1 of Terence Tao's *Analysis I*."
+msgstr ""
+
+#. §0: `IntEq_def`
+#. §1: `(a —— b) ≡ᵢ (c —— d) ↔ a + d = c + b`
+#: Game.MyInt.Definition
+msgid "§0 is the iff characterization of integer equality:\n"
+"    §1.\n"
+"    Drag in the default (forward) direction to unpack the integer equality into\n"
+"    the underlying natural-number equality, or right-click to reverse the arrow\n"
+"    and repack it."
+msgstr ""
+
+#. §0: `-(a —— b) = (b —— a)`
+#. §1: `(a —— b) ≡ᵢ (a' —— b')`
+#. §2: `(-(a —— b)) ≡ᵢ (-(a' —— b'))`
+#: Game.Levels.Integers.L06_NegWellDefined
+msgid "We define the negation of an integer by §0.\n"
+"\n"
+"For this to make sense, we must check that equal integers have\n"
+"equal negations. That is: if §1,\n"
+"then §2."
+msgstr ""
+
+#. §0: `(a —— b) ≡ᵢ (c —— d)`
+#. §1: `(c —— d) ≡ᵢ (a —— b)`
+#. §2: `a + d = c + b`
+#. §3: `c + b = a + d`
+#: Game.Levels.Integers.L02_IntEqSymm
+msgid "If §0, then §1.\n"
+"\n"
+"Under the hood, this means: if §2, then §3."
+msgstr ""
+
+#. §0: `lemma_3 a b c hc`
+#. §1: `a / c ≤ b`
+#. §2: `a ≤ b * c`
+#. §3: `0 < c`
+#: Game.Continuity.Definition
+msgid "§0 rewrites §1 as §2 (requires §3)."
+msgstr ""
+
+#. §0: `x_n = 1/(1+n)`
+#. §1: `1, 1/2, 1/3, 1/4, …`
+#. §2: `[0, 1]`
+#: Game.Levels.Sequences.L03_HarmonicOneSteady
+msgid "Consider the sequence §0: §1.\n"
+"\n"
+"All of its values sit inside the interval §2, so any two terms\n"
+"differ by at most 1. This sequence is 1-steady."
+msgstr ""
+
+#: Game.Levels.Integers.L01_IntEqRefl
+msgid "Integer equality is reflexive: every integer equals itself."
+msgstr ""
+
+#: Game.Levels.Integers.L03_IntEqTrans
+msgid "Integer equality is transitive."
+msgstr ""
+
+#. §0: `a —— b`
+#. §1: `(a —— b)`
+#. §2: `(c —— d)`
+#. §3: `a + d = c + b`
+#: Game
+msgid "# Welcome to the Real Numbers Game\n"
+"\n"
+"Following Terence Tao's *Analysis I*, we build the number systems\n"
+"from the ground up — starting with the integers.\n"
+"\n"
+"You have already mastered the natural numbers in the Natural Number Game.\n"
+"Now we extend them: an integer is a formal difference §0 of two\n"
+"natural numbers, where §1 and §2 are considered equal\n"
+"when §3.\n"
+"\n"
+"Click on **Integers World** to begin, or jump ahead to\n"
+"**Sequences World** to meet Cauchy sequences of rationals."
+msgstr ""
+
+#: Game.Levels.Integers.L05_AddComm
+msgid "Integer Addition is Commutative"
+msgstr ""
+
+#. §0: `≤ 0`
+#: Game.Levels.Sequences.L01_ConstZeroSteady
+msgid "All terms of a constant sequence agree, so their distance is 0 — which is\n"
+"certainly §0."
+msgstr ""
+
+#: Game.Levels.Sequences.L04_ConstCauchy
+msgid "A constant sequence is the prototypical Cauchy sequence — it never\n"
+"moves at all."
+msgstr ""
+
+#. §0: `x^2`
+#: Game.Levels.Continuity.L01_SqContinuous
+msgid "§0 is continuous everywhere"
+msgstr ""
